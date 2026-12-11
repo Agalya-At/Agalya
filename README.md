@@ -44,6 +44,10 @@ I'm a **UI/UX Designer, Product Designer and Webflow Developer** with 6+ years o
 I enjoy transforming complex ideas into simple, meaningful and user-friendly experiences.
 
 <br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 **What I work on**
 
